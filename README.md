@@ -1,2 +1,2 @@
-# Klinok-Browser
-Klinok Browser - браузер на Chromium
+# Ornit Browser
+Ornit Browser - браузер на Chromium
